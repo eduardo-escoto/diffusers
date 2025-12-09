@@ -1,0 +1,8 @@
+[project]
+name = "diffusers"
+version = "0.1.0"
+description = "Generalized diffuser models"
+authors = [{ name = "Eduardo Esoto", email = "eduardo@ucsd.edu" }]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = ["lightning>=2.6.0", "torch>=2.9.1"]
